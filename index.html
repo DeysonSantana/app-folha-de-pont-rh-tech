@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RH-Tech | Simulador de Ponto Eletrônico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>⏱️ Registro de Ponto Eletrônico</h1>
+            <p>Controle de jornada e cálculo automatizado de banco de horas</p>
+        </header>
+
+        <main class="painel">
+            <section class="col-form">
+                <h2>Bater Ponto</h2>
+                <form id="form-ponto">
+                    <div class="input-group">
+                        <label for="data">Data do Trabalho:</label>
+                        <input type="date" id="data" required>
+                    </div>
+
+                    <div class="input-group flex-row">
+                        <div>
+                            <label for="entrada">Hora Entrada:</label>
+                            <input type="time" id="entrada" required>
+                        </div>
+                        <div>
+                            <label for="saida">Hora Saída:</label>
+                            <input type="time" id="saida" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" id="btn-registrar">Registrar Ponto</button>
+                </form>
+            </section>
+
+            <section class="col-historico">
+                <h2>Histórico de Registros</h2>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Data</th>
+                                <th>Entrada</th>
+                                <th>Saída</th>
+                                <th>Trabalhadas</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="lista-pontos">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
